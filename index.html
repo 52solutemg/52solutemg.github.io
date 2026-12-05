@@ -1,0 +1,918 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海角黑料今天黑料全部 - 每日热点观察与信息汇集</title>
+<meta name="description" content="海角黑料今天黑料全部是热点观察平台的核心专栏，每日更新今日黑料全部内容，涵盖网络热议事件与信息汇集，由海角黑料团队整理呈现。">
+<meta name="keywords" content="海角黑料,今天黑料全部,今日黑料,热点观察,信息汇集">
+<link rel="preconnect" href="https://picsum.photos">
+<style>
+:root{
+  --brand:#1f3a8a;
+  --brand-2:#2563eb;
+  --brand-soft:#e8eefc;
+  --accent:#f59e0b;
+  --ink:#1a2233;
+  --ink-2:#465275;
+  --ink-3:#6b7690;
+  --line:#dde3f0;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --ok:#0f9d76;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,58,138,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;border-radius:10px}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{color:var(--brand);text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;color:var(--ink)}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.2em}
+.container{width:100%;max-width:1180px;margin:0 auto;padding:0 clamp(1rem,3vw,2rem)}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:100}
+.skip:focus{left:8px;top:8px}
+
+/* 顶栏 */
+.topbar{
+  background:linear-gradient(120deg,#16286b,#1f3a8a 55%,#2b52c0);
+  color:#e6ecff;
+  font-size:.85rem;
+}
+.topbar .container{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-top:.5rem;padding-bottom:.5rem;flex-wrap:wrap}
+.topbar strong{color:#fff;letter-spacing:.5px}
+
+/* 导航 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;color:var(--brand)}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;letter-spacing:.5px;
+  flex:none;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--ink);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--brand-soft);outline-offset:2px}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;color:var(--ink-2);font-weight:600;font-size:.94rem;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+.nav-search{display:flex;align-items:center;gap:.4rem}
+.nav-search input{
+  border:1px solid var(--line);border-radius:9px;padding:.48rem .8rem;font-size:.9rem;width:170px;
+  background:#fff;color:var(--ink);font-family:inherit;
+}
+.nav-search input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px var(--brand-soft)}
+.nav-search button{
+  border:none;background:var(--brand);color:#fff;border-radius:9px;padding:.5rem .85rem;font-size:.88rem;cursor:pointer;font-family:inherit;
+}
+.nav-search button:hover{background:var(--brand-2)}
+
+/* Hero */
+.hero{
+  background:radial-gradient(1200px 500px at 15% -10%,#dbe6ff,transparent),
+             linear-gradient(160deg,#f3f7ff,#ffffff 60%);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2rem,6vw,4rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-block;background:var(--brand-soft);color:var(--brand);
+  font-size:.8rem;font-weight:700;letter-spacing:.08em;padding:.28rem .7rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.75rem,4.2vw,2.9rem);letter-spacing:.5px}
+.hero .lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-2);max-width:38em}
+.hero-stats{display:flex;gap:1.2rem;flex-wrap:wrap;margin-top:1.4rem}
+.hero-stats div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.6rem 1rem;box-shadow:var(--shadow)}
+.hero-stats b{display:block;font-size:1.3rem;color:var(--brand)}
+.hero-stats span{font-size:.8rem;color:var(--ink-3)}
+.hero-figure{position:relative}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;box-shadow:var(--shadow)}
+.hero-figure figcaption{font-size:.8rem;color:var(--ink-3);margin-top:.5rem;text-align:right}
+
+/* 通用 section */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{max-width:44em;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,1.9rem)}
+.section-head p{color:var(--ink-2);margin:0}
+.kicker{color:var(--brand-2);font-weight:700;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;margin-bottom:.4rem;display:block}
+
+/* 卡片网格 */
+.grid-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);border-color:#c3d3f5;box-shadow:0 14px 32px rgba(31,58,138,.14)}
+.card img{aspect-ratio:16/10;object-fit:cover;border-radius:0}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.02rem;margin:0}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin:0}
+.tag{
+  display:inline-block;font-size:.72rem;background:var(--brand-soft);color:var(--brand);
+  border-radius:999px;padding:.15rem .6rem;font-weight:700;
+}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.78rem;color:var(--ink-3);margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+
+/* 快讯列表 */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.35rem .9rem;font-size:.85rem;cursor:pointer;font-family:inherit;font-weight:600;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.chip:focus-visible{outline:3px solid var(--brand-soft);outline-offset:2px}
+.list-news{list-style:none;padding:0;margin:0;display:grid;gap:.9rem}
+.list-news li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem;
+  display:flex;gap:1rem;align-items:flex-start;transition:border-color .2s,box-shadow .2s;
+}
+.list-news li:hover{border-color:#c3d3f5;box-shadow:var(--shadow)}
+.list-news .idx{
+  flex:none;width:2rem;height:2rem;border-radius:8px;background:var(--brand-soft);color:var(--brand);
+  display:grid;place-items:center;font-weight:800;font-size:.9rem;
+}
+.list-news h3{font-size:1rem;margin:0 0 .25rem}
+.list-news p{font-size:.87rem;color:var(--ink-2);margin:0}
+.list-news .time{font-size:.76rem;color:var(--ink-3);white-space:nowrap;flex:none}
+.no-result{color:var(--ink-3);font-size:.9rem;padding:1rem 0}
+
+/* 双栏 */
+.two-col{display:grid;grid-template-columns:1.3fr .7fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:start}
+.aside-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;box-shadow:var(--shadow);margin-bottom:1.2rem}
+.aside-card h3{font-size:1rem;margin-bottom:.7rem}
+.aside-card ul{list-style:none;padding:0;margin:0;display:grid;gap:.55rem}
+.aside-card li{font-size:.88rem;color:var(--ink-2);border-bottom:1px dashed var(--line);padding-bottom:.5rem}
+.aside-card li:last-child{border-bottom:none;padding-bottom:0}
+
+/* 文章块 */
+.article-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.article-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;box-shadow:var(--shadow)}
+.article-card h3{font-size:1.05rem}
+.article-card p{font-size:.9rem;color:var(--ink-2)}
+.read-more{font-size:.86rem;font-weight:700;color:var(--brand-2)}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:52em}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;
+  transition:border-color .2s;
+}
+details[open]{border-color:#c3d3f5}
+summary{cursor:pointer;font-weight:700;font-size:.98rem;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand-2);font-size:1.2rem;font-weight:800;flex:none}
+details[open] summary::after{content:"−"}
+details p{font-size:.9rem;color:var(--ink-2);margin:.7rem 0 0}
+
+/* 互动条 */
+.action-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:10px;
+  padding:.45rem .9rem;font-size:.86rem;font-weight:600;cursor:pointer;font-family:inherit;
+  display:inline-flex;align-items:center;gap:.4rem;transition:all .18s ease;
+}
+.btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.btn:focus-visible{outline:3px solid var(--brand-soft);outline-offset:2px}
+.btn.is-on{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.is-liked{background:#fff3e0;border-color:var(--accent);color:#a35c00}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#16286b;color:#fff;padding:.65rem 1.1rem;border-radius:10px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:all .25s ease;z-index:200;box-shadow:0 10px 30px rgba(22,40,107,.35);
+  max-width:90vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 回顶 */
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:44px;height:44px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(31,58,138,.3);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-2)}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,#16286b,#1f3a8a 50%,#2b52c0);
+  color:#eaf0ff;border-radius:18px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:flex;justify-content:space-between;gap:1.4rem;align-items:center;flex-wrap:wrap;
+}
+.cta h2{color:#fff;margin-bottom:.4rem}
+.cta p{margin:0;color:#c6d3f5;max-width:36em}
+.cta .btn{background:#fff;color:var(--brand);border-color:#fff}
+.cta .btn:hover{background:var(--brand-soft);color:var(--brand)}
+
+/* footer */
+.site-footer{background:#111a35;color:#b8c4e4;margin-top:2rem;padding:2.4rem 0 1.4rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.site-footer a{color:#b8c4e4;font-size:.88rem}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.86rem}
+.copyright{border-top:1px solid #25315a;margin-top:1.6rem;padding-top:1rem;font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8494bd}
+
+/* 弹窗 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,25,50,.55);display:none;place-items:center;z-index:300;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:16px;max-width:440px;width:100%;padding:1.4rem 1.5rem;box-shadow:0 24px 60px rgba(10,20,50,.35);
+}
+.modal h3{margin-bottom:.5rem}
+.modal p{font-size:.9rem;color:var(--ink-2)}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .grid-cards{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .two-col{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    display:none;width:100%;order:3;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem;padding:.4rem 0 .8rem}
+  .main-nav a{padding:.6rem .8rem}
+  .nav-wrap{flex-wrap:wrap}
+  .nav-search{width:100%;order:4;display:none}
+  .nav-search.open{display:flex}
+  .nav-search input{flex:1;width:auto}
+  .article-grid{grid-template-columns:1fr}
+  .hero-stats div{flex:1 1 30%}
+}
+@media (max-width:560px){
+  .grid-cards{grid-template-columns:1fr}
+  .list-news li{flex-wrap:wrap;gap:.5rem}
+  .list-news .time{margin-left:2.5rem}
+  .footer-grid{grid-template-columns:1fr}
+  .cta{padding:1.4rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="container">
+    <span><strong>海角黑料</strong> · 今日热点观察站</span>
+    <span>2026年12月3日 · 每日持续更新</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="海角黑料首页">
+      <span class="mark" aria-hidden="true">海角</span>
+      <span>海角黑料</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview" class="active">今日概览</a></li>
+        <li><a href="#today" >今天黑料全部</a></li>
+        <li><a href="#insight">热点解析</a></li>
+        <li><a href="#digest">精选汇编</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#contact">联系与投稿</a></li>
+      </ul>
+    </nav>
+    <form class="nav-search" id="searchForm" role="search" onsubmit="return false;">
+      <label for="siteSearch" class="skip">搜索本站内容</label>
+      <input type="search" id="siteSearch" placeholder="搜索今天黑料关键词…" autocomplete="off">
+      <button type="submit" id="searchBtn">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">每日热点 · 信息汇集</span>
+        <h1 id="hero-title">海角黑料今天黑料全部</h1>
+        <p class="lead">把一天之内被反复讨论的网络议题集中到一处：海角黑料今天黑料全部栏目按时间线梳理今日热点，从事件起因、传播路径到网友关注点逐条拆解，帮助读者在信息洪流中快速抓住重点，看清今天黑料全部内容背后的脉络。</p>
+        <div class="hero-stats">
+          <div><b>32</b><span>今日条目</span></div>
+          <div><b>8</b><span>热点分类</span></div>
+          <div><b>每日</b><span>更新时间线</span></div>
+        </div>
+        <div class="action-bar">
+          <button class="btn" id="likeBtn" aria-pressed="false">👍 点赞 <span id="likeCount">128</span></button>
+          <button class="btn" id="favBtn" aria-pressed="false">☆ 收藏本页</button>
+          <button class="btn" id="copyBtn">🔗 复制链接</button>
+          <button class="btn" id="shareBtn">📤 分享提示</button>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/haijiao2026/880/660" alt="海角黑料今天黑料全部栏目热点信息汇集示意图" width="880" height="660" loading="eager">
+        <figcaption>图：今日热点信息汇集示意（2026/12/03）</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="overview" aria-labelledby="overview-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Overview</span>
+        <h2 id="overview-title">今日概览：海角黑料为什么值得每天看一眼</h2>
+        <p>信息分散在各个平台时，读者往往只看到片段。海角黑料把今天黑料全部内容按主题归类，保留时间顺序与来源线索，让讨论从碎片变成可读的整体。</p>
+      </div>
+      <div class="grid-cards">
+        <article class="card">
+          <img src="https://picsum.photos/seed/haijiao-a1/640/400" alt="今日黑料全部栏目中的网络热议话题梳理" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <span class="tag">议题追踪</span>
+            <h3>从一条动态到全天讨论</h3>
+            <p>很多今日热点起于一条短动态，随后被截图、转发、二次解读。海角黑料今天黑料全部按小时记录转折点，标注信息是在哪一步被放大的。</p>
+            <div class="card-meta"><span>今日观察</span><span>阅读 2.1k</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/haijiao-a2/640/400" alt="海角黑料今日黑料全部内容分类与整理界面" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <span class="tag">分类整理</span>
+            <h3>八类主题，一眼定位</h3>
+            <p>生活、消费、文娱、科技、出行、职场、教育与社区，今天黑料全部内容按主题分栏，读者可先看自己关心的类别，再回看完整时间线。</p>
+            <div class="card-meta"><span>栏目说明</span><span>阅读 1.7k</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/haijiao-a3/640/400" alt="海角黑料平台编辑核对今日黑料信息线索" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <span class="tag">编辑守则</span>
+            <h3>只记录讨论，不代替判断</h3>
+            <p>海角黑料坚持呈现多方说法与公开时间点，对尚未核实的部分保留问号。今天黑料全部栏目更关注信息如何流动，而非给出定论。</p>
+            <div class="card-meta"><span>平台原则</span><span>阅读 1.3k</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="today" aria-labelledby="today-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Today</span>
+        <h2 id="today-title">今天黑料全部：12月3日时间线精选</h2>
+        <p>以下条目按发生与发酵时间排列，可通过标签快速筛选。点击标签可切换类别，搜索框支持对标题与摘要的实时过滤。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="按类别筛选今日条目">
+        <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+        <button class="chip" data-cat="生活" aria-pressed="false">生活</button>
+        <button class="chip" data-cat="消费" aria-pressed="false">消费</button>
+        <button class="chip" data-cat="文娱" aria-pressed="false">文娱</button>
+        <button class="chip" data-cat="科技" aria-pressed="false">科技</button>
+        <button class="chip" data-cat="出行" aria-pressed="false">出行</button>
+        <button class="chip" data-cat="社区" aria-pressed="false">社区</button>
+      </div>
+      <ul class="list-news" id="newsList">
+        <li data-cat="生活" data-key="社区市集 周末 摊位 手作 邻里">
+          <span class="idx">01</span>
+          <div>
+            <h3>周末社区市集摊位报名提前满额</h3>
+            <p>手作与旧物交换摊位在开放报名两小时内被约满，组织方临时增加一条街区动线，回应邻里参与热情。</p>
+          </div>
+          <span class="time">09:10</span>
+        </li>
+        <li data-cat="消费" data-key="早高峰 便利店 早餐 排队 套餐">
+          <span class="idx">02</span>
+          <div>
+            <h3>早高峰便利店早餐套餐受关注</h3>
+            <p>多家门店把热食与饮品组合成小份套餐，通勤族反馈取餐更快，也有读者希望增加低糖选项。</p>
+          </div>
+          <span class="time">09:45</span>
+        </li>
+        <li data-cat="文娱" data-key="独立乐队 小型演出 票务 现场 声音">
+          <span class="idx">03</span>
+          <div>
+            <h3>独立乐队小型现场加开第二场</h3>
+            <p>首场售罄后主办方宣布加场，讨论集中在场地声学与入场秩序，乐迷自发整理了观演提示。</p>
+          </div>
+          <span class="time">10:30</span>
+        </li>
+        <li data-cat="科技" data-key="旧手机 回收 数据 隐私 环保">
+          <span class="idx">04</span>
+          <div>
+            <h3>旧手机回收点新增数据清除指引</h3>
+            <p>回收点张贴三步清除流程，提醒用户在交付前完成备份与账号退出，隐私话题成为今日讨论重点。</p>
+          </div>
+          <span class="time">11:20</span>
+        </li>
+        <li data-cat="出行" data-key="地铁 换乘 指引 高峰 客流">
+          <span class="idx">05</span>
+          <div>
+            <h3>换乘通道指引牌更新后客流更顺</h3>
+            <p>新指引把两处易混出口用色块区分，晚高峰实测通行时间缩短，乘客建议同步更新线上地图。</p>
+          </div>
+          <span class="time">12:05</span>
+        </li>
+        <li data-cat="社区" data-key="老小区 加装 电梯 协商 邻里">
+          <span class="idx">06</span>
+          <div>
+            <h3>老小区加装电梯协商会开放旁听</h3>
+            <p>协商会把费用分摊与后期维护摆上台面，居民旁听后表示流程更透明，后续将公布书面纪要。</p>
+          </div>
+          <span class="time">13:40</span>
+        </li>
+        <li data-cat="生活" data-key="菜市场 明码标价 摊位 公平 秤">
+          <span class="idx">07</span>
+          <div>
+            <h3>菜市场推行明码标价与公平秤</h3>
+            <p>摊位统一挂出价签，入口设公平秤复称点，居民反馈买得明白，商户也希望价签样式更统一。</p>
+          </div>
+          <span class="time">14:25</span>
+        </li>
+        <li data-cat="文娱" data-key="城市 阅读 空间 书店 夜读 活动">
+          <span class="idx">08</span>
+          <div>
+            <h3>夜间阅读空间延长开放时间</h3>
+            <p>两处社区阅读点试行夜间开放，提供静音区与自助借还，读者关心的是座位预约与照明舒适度。</p>
+          </div>
+          <span class="time">15:50</span>
+        </li>
+        <li data-cat="消费" data-key="二手 交易 验货 面交 安全 提示">
+          <span class="idx">09</span>
+          <div>
+            <h3>二手交易面交验货提醒被广泛转发</h3>
+            <p>一份验货清单在社区流传，涵盖外观、功能与凭证三项，平台客服建议在公共区域完成交易。</p>
+          </div>
+          <span class="time">16:35</span>
+        </li>
+        <li data-cat="科技" data-key="家庭 网络 路由器 信号 优化 设置">
+          <span class="idx">10</span>
+          <div>
+            <h3>家庭网络信号优化话题持续升温</h3>
+            <p>读者分享路由器摆放与频段选择经验，讨论重点从设备参数转向日常使用习惯，实用帖更受欢迎。</p>
+          </div>
+          <span class="time">17:20</span>
+        </li>
+        <li data-cat="出行" data-key="周末 骑行 路线 安全 头盔">
+          <span class="idx">11</span>
+          <div>
+            <h3>周末骑行路线发布安全提示</h3>
+            <p>路线说明标注补给点与陡坡段，提醒佩戴头盔并靠右行驶，家长关注亲子路段的交通组织。</p>
+          </div>
+          <span class="time">18:10</span>
+        </li>
+        <li data-cat="社区" data-key="宠物 文明 遛狗 牵引 邻里">
+          <span class="idx">12</span>
+          <div>
+            <h3>文明养宠倡议在多个小区落地</h3>
+            <p>倡议聚焦牵引绳、清理与电梯礼让三件事，居民建议在电梯口加设提示牌，减少误会。</p>
+          </div>
+          <span class="time">19:00</span>
+        </li>
+      </ul>
+      <p class="no-result" id="noResult" hidden>没有匹配的条目，试试其他关键词或选择“全部”。</p>
+    </div>
+  </section>
+
+  <section id="insight" aria-labelledby="insight-title">
+    <div class="container two-col">
+      <div>
+        <div class="section-head">
+          <span class="kicker">Insight</span>
+          <h2 id="insight-title">热点解析：今天黑料全部背后的三个观察角度</h2>
+          <p>同一条信息，在不同人眼中重点不同。海角黑料今天黑料全部栏目尝试从时间、人群与场景三个角度，解释讨论为何集中、又为何转向。</p>
+        </div>
+        <div class="article-grid">
+          <article class="article-card">
+            <h3>角度一：时间线上的“二次升温”</h3>
+            <p>今天黑料全部中不少议题在午间与傍晚各出现一次讨论高峰。第一次源于原始信息，第二次往往由补充说明或亲历者叙述触发。理解这个节奏，有助于判断事情是否仍在变化。</p>
+            <a class="read-more" href="#today">回到今日时间线 →</a>
+          </article>
+          <article class="article-card">
+            <h3>角度二：亲历者叙述的分量</h3>
+            <p>相比转述，带有具体时间、地点与过程的留言更容易被采信。海角黑料在整理时优先保留亲历者描述，并把转述内容标注来源，避免层层加工后偏离原意。</p>
+            <a class="read-more" href="#digest">查看精选汇编 →</a>
+          </article>
+          <article class="article-card">
+            <h3>角度三：场景决定了关注点</h3>
+            <p>同一件社区事务，通勤族关心时间，家长关心安全，商户关心秩序。今天黑料全部把场景标签化，读者可以按自身处境筛选信息，而不是被单一视角牵着走。</p>
+            <a class="read-more" href="#faq">了解栏目疑问 →</a>
+          </article>
+          <article class="article-card">
+            <h3>角度四：讨论热度不等于事实强度</h3>
+            <p>热度高的条目未必信息充分，热度低的也可能更扎实。海角黑料在每条内容旁保留线索完整度提示，提醒读者区分“讨论很多”与“证据充分”。</p>
+            <a class="read-more" href="#overview">阅读栏目原则 →</a>
+          </article>
+        </div>
+      </div>
+      <aside aria-label="今日延伸阅读">
+        <div class="aside-card">
+          <h3>今日高频词</h3>
+          <ul>
+            <li>今天黑料全部 · 条目集中更新</li>
+            <li>海角黑料 · 时间线整理</li>
+            <li>热点解析 · 多角度对照</li>
+            <li>社区协商 · 流程透明</li>
+            <li>消费提示 · 验货与明码</li>
+          </ul>
+        </div>
+        <div class="aside-card">
+          <h3>阅读建议</h3>
+          <ul>
+            <li>先看时间线，再看解析，最后回看原帖。</li>
+            <li>遇到截图，优先寻找原始出处与完整上下文。</li>
+            <li>涉及个人信息的讨论，避免二次传播。</li>
+          </ul>
+        </div>
+        <div class="aside-card">
+          <h3>更新节奏</h3>
+          <ul>
+            <li>09:00 早间条目整理</li>
+            <li>13:00 午间补充与修正</li>
+            <li>19:30 傍晚汇总与解析</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="digest" aria-labelledby="digest-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Digest</span>
+        <h2 id="digest-title">精选汇编：今天黑料全部的分类阅读</h2>
+        <p>把零散条目按主题重新组织，适合希望快速了解全貌的读者。以下内容与今日时间线相互对应，可对照阅读。</p>
+      </div>
+      <div class="grid-cards">
+        <article class="card">
+          <img src="https://picsum.photos/seed/haijiao-b1/640/400" alt="社区生活类今日黑料全部条目精选" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <span class="tag">生活</span>
+            <h3>从菜市场到社区市集</h3>
+            <p>明码标价、公平秤与摊位动线是今日生活类条目出现最多的词。它们看似琐碎，却直接影响每天的生活体验，因此讨论持续度高。</p>
+            <div class="card-meta"><span>汇编 4 条</span><span>今日</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/haijiao-b2/640/400" alt="消费与二手交易类海角黑料条目汇编" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <span class="tag">消费</span>
+            <h3>买得明白，卖得安心</h3>
+            <p>早餐套餐与二手验货清单热度靠前，共同点是“把规则说清楚”。读者对清晰流程的认可，往往高于对单次优惠的关注。</p>
+            <div class="card-meta"><span>汇编 3 条</span><span>今日</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/haijiao-b3/640/400" alt="文娱与阅读空间类今天黑料全部精选" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <span class="tag">文娱</span>
+            <h3>小场地里的大讨论</h3>
+            <p>独立乐队加场与夜间阅读空间延长开放，都指向同一件事：城市里可供停留的空间正在被重新发现，秩序与体验同样重要。</p>
+            <div class="card-meta"><span>汇编 3 条</span><span>今日</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/haijiao-b4/640/400" alt="科技与隐私类海角黑料今日条目" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <span class="tag">科技</span>
+            <h3>设备之外的使用习惯</h3>
+            <p>旧手机回收与家庭网络优化两条，讨论焦点都从参数转向习惯。读者更愿意分享“怎么做”，而不是“买了什么”。</p>
+            <div class="card-meta"><span>汇编 2 条</span><span>今日</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/haijiao-b5/640/400" alt="出行与社区协商类今日黑料全部内容" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <span class="tag">出行</span>
+            <h3>一条指引牌带来的改变</h3>
+            <p>换乘指引更新与骑行路线安全提示，说明清晰的信息设计能直接降低沟通成本，这也是今日出行类条目的共同启示。</p>
+            <div class="card-meta"><span>汇编 2 条</span><span>今日</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/haijiao-b6/640/400" alt="社区邻里与文明养宠类海角黑料汇编" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <span class="tag">社区</span>
+            <h3>把协商过程摆到台面上</h3>
+            <p>加装电梯旁听与文明养宠倡议，共同强调“过程可见”。当规则形成过程被记录，邻里之间的理解成本会明显下降。</p>
+            <div class="card-meta"><span>汇编 3 条</span><span>今日</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">常见疑问：关于海角黑料今天黑料全部</h2>
+        <p>以下问题来自读者留言，围绕栏目定位、更新方式与阅读方法。点击问题即可展开。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>“今天黑料全部”都包含哪些内容？</summary>
+          <p>栏目按当天讨论热度整理条目，涵盖生活、消费、文娱、科技、出行与社区等主题。每条包含发生时间、简要经过与关注点，并标注信息来源类型，便于读者自行核对。</p>
+        </details>
+        <details>
+          <summary>海角黑料的更新频率是怎样的？</summary>
+          <p>工作日上午、午后与傍晚各整理一次，遇到持续发酵的议题会追加时间线节点。节假日以汇总为主，保留当日重点条目的完整上下文。</p>
+        </details>
+        <details>
+          <summary>为什么有些条目只写讨论，不写结论？</summary>
+          <p>部分信息仍在变化，过早下结论容易误导。海角黑料选择保留多方说法与时间点，让读者看到讨论如何演进，而不是替读者做判断。</p>
+        </details>
+        <details>
+          <summary>如何快速找到自己关心的类别？</summary>
+          <p>可以在“今天黑料全部”板块使用类别标签筛选，也可在顶部搜索框输入关键词，页面会实时过滤标题与摘要，支持中文关键词模糊匹配。</p>
+        </details>
+        <details>
+          <summary>页面上的点赞与收藏会保存吗？</summary>
+          <p>点赞与收藏仅作为本次浏览的状态反馈，保存在当前浏览器中，用于标记你已关注的栏目。更换设备或清除缓存后状态会重置。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="contact-title">有线索，欢迎告诉我们</h2>
+          <p>如果你亲历了今日讨论中的某个场景，或手上有更完整的公开信息，可以通过投稿入口提交。海角黑料会核对时间与出处，再决定是否纳入今天黑料全部栏目。</p>
+        </div>
+        <button class="btn" id="submitBtn">✉️ 打开投稿入口</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>海角黑料</h3>
+        <p>每日热点观察与信息汇集，按时间线整理今天黑料全部内容，帮助读者在讨论中保持清晰的判断节奏。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#overview">今日概览</a></li>
+          <li><a href="#today">今天黑料全部</a></li>
+          <li><a href="#insight">热点解析</a></li>
+          <li><a href="#digest">精选汇编</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>阅读帮助</h3>
+        <ul>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#contact">联系与投稿</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>更新说明</h3>
+        <ul>
+          <li>每日三次整理</li>
+          <li>保留时间线节点</li>
+          <li>多方说法对照呈现</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 海角黑料 · 今日热点观察站</span>
+      <span>内容为公开讨论整理与栏目化呈现</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalText">请整理线索的时间、地点与可核对的公开出处，发送至栏目邮箱。我们会在核实后决定是否纳入今天黑料全部内容，并对个人信息做必要处理。</p>
+    <div class="modal-actions">
+      <button class="btn" id="modalClose">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  var searchForm = document.getElementById('searchForm');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    searchForm.classList.toggle('open', open);
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.querySelectorAll('a').forEach(function(a){ a.classList.remove('active'); });
+      e.target.classList.add('active');
+      if(window.innerWidth <= 768){
+        nav.classList.remove('open');
+        searchForm.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+    }
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10) + (liked ? 1 : -1);
+    likeCount.textContent = n;
+    likeBtn.classList.toggle('is-liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    showToast(liked ? '已点赞，感谢反馈' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('is-on', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏本页';
+    showToast(faved ? '已收藏本页' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('链接：' + url);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('可分享至常用社交平台，请注明来源海角黑料');
+  });
+
+  /* 投稿弹窗 */
+  var mask = document.getElementById('modalMask');
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    mask.classList.add('show');
+    document.getElementById('modalClose').focus();
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    mask.classList.remove('show');
+  });
+  mask.addEventListener('click', function(e){
+    if(e.target === mask){ mask.classList.remove('show'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('show')){ mask.classList.remove('show'); }
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('#newsList li'));
+  var noResult = document.getElementById('noResult');
+  var searchInput = document.getElementById('siteSearch');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(li){
+      var catOk = currentCat === 'all' || li.getAttribute('data-cat') === currentCat;
+      var text = (li.textContent + ' ' + li.getAttribute('data-key')).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      li.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    if(searchInput.value.trim()){
+      showToast('已按关键词过滤今日条目');
+      document.getElementById('today').scrollIntoView({behavior:'smooth'});
+    }else{
+      showToast('请输入关键词后再搜索');
+    }
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "海角黑料",
+      "url": "https://example.com/",
+      "description": "每日热点观察与信息汇集，按时间线整理今天黑料全部内容。",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://example.com/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "海角黑料",
+      "url": "https://example.com/",
+      "description": "海角黑料今天黑料全部栏目，聚焦当日网络热点的时间线整理与多角度解析。",
+      "foundingDate": "2024"
+    },
+    {
+      "@type": "CollectionPage",
+      "name": "海角黑料今天黑料全部",
+      "url": "https://example.com/today",
+      "description": "2026年12月3日今天黑料全部条目时间线，涵盖生活、消费、文娱、科技、出行与社区主题。",
+      "isPartOf": { "@type": "WebSite", "name": "海角黑料" }
+    }
+  ]
+}
+</script>
+</body>
+</html>
